@@ -4,8 +4,10 @@ info:
   description: Select server that corresponds to the environment you want to use.
   version: 1.0.0
 servers:
-  - url: 'https://hjelpemidler-api.intern.dev.nav.no/api/v1'
+  - url: 'https://hjelpemidler-api-oebs-t1.intern.dev.nav.no/api/v1'
     description: test environment
+  - url: 'https://hjelpemidler-api-oebs-q1.intern.dev.nav.no/api/v1'
+    description: preprod environment
   - url: 'http://localhost:8080/api/v1'
     description: local environment
   - url: 'https://hjelpemidler-api.intern.nav.no/api/v1'
